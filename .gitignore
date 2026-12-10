@@ -1,0 +1,23 @@
+
+# Virtual environment
+venv/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing
+.pytest_cache/
+
+# Database files
+*.db
+*.sqlite3
+
+# IDE and system files
+.vscode/
+.DS_Store

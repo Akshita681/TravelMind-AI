@@ -1,0 +1,7 @@
+
+streamlit==1.68.0
+langgraph==0.2.76
+langchain-core==0.3.86
+google-genai==3.8.0
+python-dotenv==1.2.4
+pydantic==2.14.4
